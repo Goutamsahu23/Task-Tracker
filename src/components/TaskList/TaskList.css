@@ -1,0 +1,25 @@
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.emptyText {
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+/* Responsive styles for TaskList.css */
+@media (max-width: 768px) {
+  .taskList {
+    gap: 8px;
+  }
+
+  .emptyText {
+    font-size: 14px;
+    padding: 40px 0;
+  }
+}
+
